@@ -1,0 +1,8 @@
+employee_id,reporting_period,expected_hours,fictional_hourly_rate
+EMP-001,2026-08-10,40,100
+EMP-002,2026-08-10,40,100
+EMP-003,2026-08-10,40,120
+EMP-004,2026-08-10,40,90
+EMP-005,2026-08-10,40,110
+EMP-005,2026-08-10,40,110
+EMP-006,2026-08-10,40,80
